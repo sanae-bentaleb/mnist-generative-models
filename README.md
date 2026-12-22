@@ -30,4 +30,4 @@ Open `DL_projet.ipynb` in Google Colab with a T4 GPU. The notebook saves data an
 - `Rapport_DL.pdf`: report
 
 ## Authors
-Sanae Bentaleb, Bilal Bajou, Abdelillah Elaatari. Supervised by Prof. Amine Salah (ENS Fès, USMBA).
+Sanae BENTALEB, Bilal BAJOU, Abdelillah ELÂTTARI. Supervised by Prof. Amine Salah (ENS Fès, USMBA).
